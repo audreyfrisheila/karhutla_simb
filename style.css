@@ -1,0 +1,469 @@
+/* ==========================================================
+   RIMBA - Informasi dan Monitoring Bahaya Karhutla
+   Custom Stylesheet (style.css)
+   Clean, Minimalis, Modern & Sederhana
+   ========================================================== */
+
+:root {
+  --forest-dark: #1b4332;
+  --forest-primary: #2d6a4f;
+  --forest-medium: #40916c;
+  --forest-light: #e8f5e9;
+  --forest-subtle: #f2f7f4;
+  --off-white: #f8faf8;
+  --text-dark: #212529;
+  --text-muted: #596168;
+  --border-light: #e2e8e4;
+  
+  /* Indikator Bahaya */
+  --badge-rendah: #2d6a4f;
+  --badge-sedang: #d97706;
+  --badge-tinggi: #ea580c;
+  --badge-sangat-tinggi: #dc2626;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--text-dark);
+  background-color: var(--off-white);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* ----------------------------------------------------------
+   NAVBAR
+   ---------------------------------------------------------- */
+.navbar-rimba {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--border-light);
+  padding: 0.85rem 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.navbar-brand-rimba {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 800;
+  font-size: 1.35rem;
+  color: var(--forest-dark);
+  letter-spacing: -0.5px;
+  text-decoration: none;
+}
+
+.navbar-brand-rimba:hover {
+  color: var(--forest-primary);
+}
+
+.brand-badge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  background-color: var(--forest-light);
+  color: var(--forest-primary);
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.nav-link-rimba {
+  color: #495057;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.5rem 0.85rem;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.nav-link-rimba:hover {
+  color: var(--forest-primary);
+  background-color: var(--forest-subtle);
+}
+
+.nav-link-rimba.active {
+  color: var(--forest-primary);
+  background-color: var(--forest-light);
+}
+
+/* ----------------------------------------------------------
+   HERO SECTION
+   ---------------------------------------------------------- */
+.hero-section {
+  background: linear-gradient(180deg, #ffffff 0%, var(--forest-subtle) 100%);
+  border-bottom: 1px solid var(--border-light);
+  padding: 4.5rem 0 4rem;
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--forest-dark);
+  line-height: 1.25;
+  margin-bottom: 1.2rem;
+  letter-spacing: -0.5px;
+}
+
+.hero-subtitle {
+  font-size: 1.12rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  max-width: 580px;
+}
+
+.hero-image-card {
+  background-color: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  padding: 1.25rem;
+  box-shadow: 0 8px 24px rgba(27, 67, 50, 0.06);
+}
+
+/* ----------------------------------------------------------
+   BUTTONS
+   ---------------------------------------------------------- */
+.btn-rimba-primary {
+  background-color: var(--forest-primary);
+  border: 1px solid var(--forest-primary);
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+
+.btn-rimba-primary:hover {
+  background-color: var(--forest-dark);
+  border-color: var(--forest-dark);
+  color: #ffffff;
+}
+
+.btn-rimba-outline {
+  background-color: transparent;
+  border: 1.5px solid var(--forest-primary);
+  color: var(--forest-primary);
+  font-weight: 600;
+  padding: 0.65rem 1.35rem;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+
+.btn-rimba-outline:hover {
+  background-color: var(--forest-light);
+  color: var(--forest-dark);
+  border-color: var(--forest-primary);
+}
+
+/* ----------------------------------------------------------
+   STATISTIK SECTION
+   ---------------------------------------------------------- */
+.stat-card {
+  background-color: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  height: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+}
+
+.stat-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.stat-icon-red {
+  background-color: #fef2f2;
+  color: #dc2626;
+}
+
+.stat-icon-orange {
+  background-color: #fff7ed;
+  color: #ea580c;
+}
+
+.stat-icon-green {
+  background-color: var(--forest-light);
+  color: var(--forest-primary);
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--forest-dark);
+  line-height: 1;
+  margin-bottom: 0.25rem;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  margin-bottom: 0;
+}
+
+/* ----------------------------------------------------------
+   PETA SECTION & LEAFLET
+   ---------------------------------------------------------- */
+.map-container {
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  background-color: #ffffff;
+}
+
+#map {
+  height: 500px;
+  width: 100%;
+}
+
+.map-legend {
+  background-color: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.legend-color-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* ----------------------------------------------------------
+   BADGES (TINGKAT BAHAYA & STATUS)
+   ---------------------------------------------------------- */
+.badge-bahaya {
+  padding: 0.35rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: 6px;
+  display: inline-block;
+  text-align: center;
+}
+
+.badge-rendah {
+  background-color: #e8f5e9;
+  color: #1b5e20;
+}
+
+.badge-sedang {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.badge-tinggi {
+  background-color: #ffedd5;
+  color: #c2410c;
+}
+
+.badge-sangat-tinggi {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.badge-status {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.status-menunggu {
+  background-color: #f3f4f6;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+
+.status-diproses {
+  background-color: #fff7ed;
+  color: #c2410c;
+  border: 1px solid #fdba74;
+}
+
+.status-selesai {
+  background-color: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+
+/* ----------------------------------------------------------
+   CARDS (EDUKASI & CONTENT)
+   ---------------------------------------------------------- */
+.card-rimba {
+  background-color: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-rimba:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.card-rimba-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-rimba-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--forest-dark);
+  margin-bottom: 0.6rem;
+  line-height: 1.4;
+}
+
+.card-category-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--forest-primary);
+  background-color: var(--forest-light);
+  padding: 0.2rem 0.55rem;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+}
+
+.card-rimba-text {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+  flex: 1;
+}
+
+/* ----------------------------------------------------------
+   FORMS & INPUTS
+   ---------------------------------------------------------- */
+.form-card {
+  background-color: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.03);
+}
+
+.form-label-rimba {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-dark);
+  margin-bottom: 0.4rem;
+}
+
+.form-control-rimba {
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  padding: 0.65rem 0.9rem;
+  font-size: 0.95rem;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.form-control-rimba:focus {
+  border-color: var(--forest-primary);
+  outline: 0;
+  box-shadow: 0 0 0 0.2rem rgba(45, 106, 79, 0.15);
+}
+
+/* ----------------------------------------------------------
+   FOOTER
+   ---------------------------------------------------------- */
+.footer-rimba {
+  background-color: #ffffff;
+  border-top: 1px solid var(--border-light);
+  padding: 2.5rem 0 1.5rem;
+  margin-top: 3.5rem;
+}
+
+.footer-brand {
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: var(--forest-dark);
+}
+
+.footer-desc {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  max-width: 320px;
+}
+
+.footer-nav a {
+  color: var(--text-dark);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin: 0 0.6rem;
+  transition: color 0.15s ease;
+}
+
+.footer-nav a:hover {
+  color: var(--forest-primary);
+}
+
+.footer-copyright {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-light);
+  padding-top: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+/* Alert notice for demo data */
+.demo-banner {
+  background-color: #eff6ff;
+  border-bottom: 1px solid #bfdbfe;
+  color: #1e40af;
+  font-size: 0.82rem;
+  padding: 0.35rem 0;
+  text-align: center;
+}
